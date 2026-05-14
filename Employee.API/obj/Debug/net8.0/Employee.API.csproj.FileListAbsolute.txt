@@ -1,0 +1,8 @@
+D:\SURAJ\VS_Code_DotNetDevelopment\EmployeeManagementSystem\Employee.API\obj\Debug\net8.0\Employee.API.csproj.AssemblyReference.cache
+D:\SURAJ\VS_Code_DotNetDevelopment\EmployeeManagementSystem\Employee.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\SURAJ\VS_Code_DotNetDevelopment\EmployeeManagementSystem\Employee.API\obj\Debug\net8.0\Employee.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\SURAJ\VS_Code_DotNetDevelopment\EmployeeManagementSystem\Employee.API\obj\Debug\net8.0\Employee.API.AssemblyInfoInputs.cache
+D:\SURAJ\VS_Code_DotNetDevelopment\EmployeeManagementSystem\Employee.API\obj\Debug\net8.0\Employee.API.AssemblyInfo.cs
+D:\SURAJ\VS_Code_DotNetDevelopment\EmployeeManagementSystem\Employee.API\obj\Debug\net8.0\Employee.API.csproj.CoreCompileInputs.cache
+D:\SURAJ\VS_Code_DotNetDevelopment\EmployeeManagementSystem\Employee.API\obj\Debug\net8.0\Employee.API.MvcApplicationPartsAssemblyInfo.cs
+D:\SURAJ\VS_Code_DotNetDevelopment\EmployeeManagementSystem\Employee.API\obj\Debug\net8.0\Employee.API.MvcApplicationPartsAssemblyInfo.cache
