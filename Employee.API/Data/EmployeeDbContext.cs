@@ -12,5 +12,7 @@ namespace Employee.API.Data
         }
 
         public DbSet<Employee> Employees { get; set; }
+        public DbSet<Designation> Employees { get; set; }
+
     }
 }
